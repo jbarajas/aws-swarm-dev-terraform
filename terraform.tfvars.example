@@ -1,0 +1,34 @@
+# =============================================================================
+# AWS Swarm Lab - Example Variables
+# =============================================================================
+# Copy this file to terraform.tfvars and fill in your values:
+#   cp terraform.tfvars.example terraform.tfvars
+# =============================================================================
+
+# AWS CLI profile to use for authentication (from ~/.aws/credentials)
+# Leave commented out to use default profile or AWS_PROFILE env var
+aws_profile = "terraform-dev-swarm"
+
+# REQUIRED: List of IP addresses for SSH access (use https://checkip.amazonaws.com)
+# Format: ["x.x.x.x/32", "y.y.y.y/32"]
+whitelist_ips = ["YOUR_IP_HERE/32"]
+
+# Project name (used as prefix for all resources)
+project_name = "swarm-lab"
+
+# AWS Region (us-west-2 is Oregon, typically cheaper)
+aws_region = "us-west-2"
+
+# Number of Ubuntu instances to create
+instance_count = 4
+
+# Instance type (t3a.small = 2GB RAM, AMD-based, cheaper)
+instance_type = "t3a.small"
+
+# Root volume size in GB (20GB is enough for Docker)
+root_volume_size = 20
+
+# VPC and Subnet CIDR blocks (defaults are fine for most cases)
+# vpc_cidr    = "10.0.0.0/16"
+# subnet_cidr = "10.0.1.0/24"
+
